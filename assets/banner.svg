@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Bruno — Engenharia civil, saneamento e software">
-  <title>Bruno — Engenharia civil · Saneamento · Software</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Bruno — Engenheiro civil, saneamento e software">
+  <title>Bruno — Engenheiro civil · Saneamento · Software</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0a1520"/>
@@ -95,23 +95,10 @@
     <path d="M932,194 L940,202 L932,210 Z M948,194 L940,202 L948,210 Z" class="valve"/>
     <path d="M872,254 L880,262 L888,254 Z M872,270 L880,262 L888,270 Z" class="valve"/>
     <path d="M1122,144 L1130,152 L1122,160 Z M1138,144 L1130,152 L1138,160 Z" class="valve"/>
-    <g transform="translate(1000 202)">
-      <path d="M-14,0 H-7 M7,0 H14 M0,-14 V-7 M0,7 V14" stroke="#7fb2d1" stroke-width="1.2"/>
-    </g>
-    <text x="1012" y="228" class="coord">E 733.418  N 7.022.105</text>
-  </g>
-
-  <!-- escala gráfica -->
-  <g transform="translate(60 268)">
-    <rect x="0" y="0" width="40" height="5" fill="#a8c4d8"/>
-    <rect x="40" y="0" width="40" height="5" fill="none" stroke="#a8c4d8" stroke-width="1"/>
-    <text x="0" y="20" class="meta">0</text>
-    <text x="76" y="20" class="meta">50 m</text>
   </g>
 
   <!-- texto -->
-  <text x="60" y="84" class="kicker">ENGENHARIA CIVIL · SANEAMENTO · SOFTWARE</text>
-  <text x="56" y="164" class="name">Bruno</text>
-  <text x="60" y="206" class="tag">Ferramentas que ligam o campo, o CAD e o código.</text>
-  <text x="60" y="240" class="meta">Itajaí, SC  ·  SIRGAS 2000 / UTM 22S</text>
+  <text x="56" y="150" class="name">Bruno</text>
+  <text x="60" y="194" class="tag">Engenheiro civil · Saneamento · Software</text>
+  <text x="60" y="228" class="meta">Itajaí, SC</text>
 </svg>

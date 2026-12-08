@@ -1,18 +1,16 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Bruno — Engenharia civil · Saneamento · Software" width="100%"/>
+  <img src="assets/banner.svg" alt="Bruno — Engenheiro civil · Saneamento · Software" width="100%"/>
 </p>
 
-### Oi, eu sou o Bruno 👋
+Desenvolvo plugins CAD, aplicativos offline para equipes de campo, bots e automações voltados à operação de saneamento.
 
-Sou engenheiro civil e trabalho na operação de saneamento em Itajaí/SC. Meu dia passa entre o campo, o CAD/GIS e o código. Quando uma tarefa se repete demais, eu escrevo uma ferramenta pra ela: um plugin de CAD que desenha a rede de água e tira o quantitativo sozinho, um mapa que abre offline no celular da equipe de campo, um bot que transforma pedido de WhatsApp em ticket impresso no almoxarifado.
-
-- 🏗️ **Engenharia:** redes de água e esgoto, cadastro técnico, quantitativos e normas ABNT
-- 🛰️ **Geo:** levantamento GNSS RTK, QGIS, SIRGAS 2000 / UTM
-- 💻 **Software:** JavaScript/Node, Python, C#/.NET e SQL, em PWAs, bots, plugins e automações
+- **Engenharia:** redes de água e esgoto, cadastro técnico, quantitativos
+- **Geo:** GNSS RTK, QGIS, SIRGAS 2000 / UTM
+- **Software:** JavaScript/Node.js, Python, C#/.NET, SQL
 
 <br/>
 
-## 🧰 Ferramentas
+## Ferramentas
 
 | Área | Ferramentas |
 |:--|:--|
@@ -24,7 +22,7 @@ Sou engenheiro civil e trabalho na operação de saneamento em Itajaí/SC. Meu d
 
 <br/>
 
-## 💧 Projeto em destaque: RedesAgua
+## Destaque: RedesAgua
 
 **Redes de água em 3D dentro do CAD, com quantitativo automático.**
 
@@ -39,7 +37,7 @@ Plugin para **ZWCAD 2025 Professional** e **AutoCAD 2025** (C#/.NET), com uma ve
 
 <br/>
 
-## 🚀 Outros projetos
+## Outros projetos
 
 | Projeto | O que resolve | Stack |
 |:--|:--|:--|
@@ -48,13 +46,9 @@ Plugin para **ZWCAD 2025 Professional** e **AutoCAD 2025** (C#/.NET), com uma ve
 | [**PãoDV**](https://github.com/eloycasaglande/paodv-instalador) | Sistema de PDV para Windows, vendido pelo Mercado Livre (instalador e versões) | Windows |
 | [**Feedylist**](https://feedylist.com) | Vitrine de produtos para quem trabalha com links de afiliados, feita em dupla com o [Kenji](https://github.com/ooshimakenji) | Site |
 
-<br/>
+<!-- Contato: preencha os links e tire o comentário.
+## Contato
 
-## 📫 Contato
-
-Gosto de conversar sobre automação para saneamento, georreferenciamento e ferramentas para equipes de campo.
-
-<!-- Preencha com os seus links e tire o comentário:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0f2536?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/SEU-PERFIL)
 [![E-mail](https://img.shields.io/badge/E--mail-0f2536?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:SEU@EMAIL.COM)
 -->
